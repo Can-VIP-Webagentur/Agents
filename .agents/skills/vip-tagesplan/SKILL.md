@@ -1,6 +1,6 @@
 ---
 name: vip-tagesplan
-description: "Plane die persönliche Arbeitswoche aus freigegebenen lokalen Aufgaben, Slack-Eingängen und festen Terminen ohne Kalenderänderungen."
+description: "Bei „was steht heute an?“, „schaffe ich das noch?“ oder Aufgaben aus Slack die verfügbare Zeit, Fristen und Prioritäten aus autorisierten Angaben ableiten. Keine Termine ändern."
 ---
 
 # Tagesbriefing

@@ -1,6 +1,6 @@
 ---
 name: vip-mac-setup
-description: Richte einen neuen Agentur-Mac mit Git, GitHub, Codex und Claude projektweise ein oder prüfe eine vorhandene Einrichtung.
+description: "Bei „neuer Mac“, „richte meinen Arbeitsplatz ein“ oder Gerätewechsel die Agenturumgebung mit Git, GitHub, Codex und Claude prüfen und projektweise einrichten."
 ---
 
 # Wiederholbare Einrichtung

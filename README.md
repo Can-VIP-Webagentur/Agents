@@ -30,11 +30,16 @@ Bei abweichenden vorhandenen Regeln stoppt der Standardlauf vor dem Schreiben. M
 | Kamerafahrt planen | [vip-blender-previz](skills/vip-blender-previz/SKILL.md) | Geometrie, Kamera und Keyframes |
 | Arbeitstag strukturieren | [vip-tagesplan](skills/vip-tagesplan/SKILL.md) | Freie Zeitblöcke, Konflikte und Rückfragen |
 
-Beispiel für Codex
-> $vip-art-direction Entwirf zwei Ansätze für eine Werkstatt mit Originalfotos von Lackreparaturen. Zeige, wie sich beide auf einem Telefon unterscheiden.
+## Einfach den Auftrag schreiben
 
-Beispiel für Claude Code
-> /vip-web-review Prüfe den lokalen Entwurf bei drei Breiten. Begründe die wichtigsten Änderungen.
+Codex und Claude Code wählen im eingerichteten Projekt anhand der Beschreibung und der gemeinsamen Projektregeln selbst die passenden Skills. Die Namen in der Tabelle dienen zum Nachschlagen. Normale Sprache genügt.
+
+- „Unsere Website sieht aus wie ein Baukasten. Bau den Einstieg hochwertiger um.“ Entwurf, Umsetzung, Browserprüfung und sicherer Pull Request.
+- „Ich brauche fünf frische Reels für die Werkstatt und einen Plan für den Dreh.“ Trendbelege, Drehbücher und gebündelte Aufnahmen.
+- „Die Kamera soll wie im Moodboard durchs Tor bis an den Lack fahren.“ Modellberatung, einfache Kamerareferenz und Prompt. Jede mögliche Credit-Ausgabe braucht eine eigene Zustimmung.
+- „Was schaffe ich heute vor dem Dreh?“ Tagesplanung anhand verfügbarer Termine.
+
+Bei geschützten eigenen Regeln mit --keep-rules den Abschnitt „Automatische Auswahl bei jedem Auftrag“ und die Freigabegrenzen in die eigenen Regeln übernehmen. Nach Zustimmung zum Projekt die Sitzung neu starten. Die Auswahl erfolgt durch das jeweilige Modell und kann bei mehrdeutigen Aufträgen variieren.
 
 ## Rollen und Grenzen
 
@@ -44,7 +49,7 @@ Die Regeln steuern das Verhalten der Assistenten. Sie sind keine technische Sper
 
 ## Pflege
 
-Quellen sind skills/, roles.json und codex-agent-kit/AGENTS.md. Änderungen mit node install.mjs . --apply im Kit spiegeln. Bei Änderungen der AGENTS.md die Root-Datei nach Prüfung gezielt angleichen. Anschließend node --test test.mjs ausführen. Lokal geänderte Kopien werden nicht automatisch ersetzt. Aus dem Katalog entfernte Dateien bleiben in Zielprojekten bis zur manuellen Prüfung bestehen.
+Quellen sind skills/, roles.json und codex-agent-kit/AGENTS.md. Änderungen mit node install.mjs . --apply im Kit spiegeln. Unveränderte, vom Installer verwaltete Regeln werden bei Updates mit aktualisiert. Eigene Fassungen bleiben geschützt. Anschließend node --test test.mjs ausführen. Lokal geänderte Kopien werden nicht automatisch ersetzt. Aus dem Katalog entfernte Dateien bleiben in Zielprojekten bis zur manuellen Prüfung bestehen.
 
 Für einen fairen Gestaltungsvergleich in getrennten Testprojekten dieselben Texte, Fotos, Breiten und Zeitbudgets verwenden. [Impeccable](https://github.com/pbakaus/impeccable), [Taste Skill](https://github.com/Leonxlnx/taste-skill) und [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) sind optionale Vergleichskandidaten. Sie sind nicht enthalten. Vor einer Übernahme Lizenz, Version, Skripte und externe Verbindungen prüfen.
 

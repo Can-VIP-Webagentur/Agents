@@ -1,6 +1,6 @@
 ---
 name: vip-blender-previz
-description: "Plane einfache Blender-Blockouts und Kamerafahrten als Bewegungsreferenz für Videoaufnahmen oder KI-Video."
+description: "Bei „die Kamera soll durch die Halle fliegen“, 3D-Referenzen oder einfachen Platzhaltern für eine Kamerafahrt eine Blender-Vorschau planen. Keine Generierung."
 ---
 
 # Minimaler räumlicher Test

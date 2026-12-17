@@ -1,6 +1,6 @@
 ---
 name: vip-higgsfield
-description: "Plane Higgsfield-Szenen aus Moodboards mit Modellauswahl, konsistenten Figuren, Props und Prompts. Jede mögliche Credit-Ausgabe einzeln freigeben lassen."
+description: "Bei Moodboards, KI-Spots, wiederkehrenden Figuren, Props und „wie setze ich diesen Look um?“ Modelle, Referenzen und Prompts für Higgsfield planen. Jede mögliche Credit-Ausgabe einzeln freigeben lassen."
 ---
 
 # Erst beraten, dann einzeln freigeben

@@ -48,3 +48,27 @@ test('Keine Schreibvorgänge über fremde Symlinks',t=>{
   assert.notEqual(run('--apply').status,0);
   assert.equal(fs.existsSync(path.join(base,'skills')),false);
 });
+test('Unveränderte Kit-Regeln aktualisieren, lokale Änderungen schützen',async t=>{
+  const {project,run}=fixture(t);
+  const {createHash}=await import('node:crypto');
+  assert.equal(run('--apply').status,0);
+  const rules=path.join(project,'AGENTS.md');
+  const index=path.join(project,'.vip-kit.json');
+  const current=fs.readFileSync(rules,'utf8');
+  const old='Alte Kit-Regeln';
+  fs.writeFileSync(rules,old);
+  const state=JSON.parse(fs.readFileSync(index,'utf8'));
+  state['AGENTS.md']=createHash('sha256').update(old).digest('hex');
+  fs.writeFileSync(index,JSON.stringify(state));
+  assert.equal(run('--apply').status,0);
+  assert.equal(fs.readFileSync(rules,'utf8'),current);
+  for(const [,name] of current.matchAll(/\b(vip-[a-z-]+)\b/g)){
+    for(const [skills,agents,ext] of [['.agents','.codex','toml'],['.claude','.claude','md']]){
+      assert.ok(fs.existsSync(path.join(project,skills,'skills',name,'SKILL.md'))||
+        fs.existsSync(path.join(project,agents,'agents',name+'.'+ext)),name);
+    }
+  }
+  fs.appendFileSync(rules,'Eigener Zusatz');
+  assert.equal(run('--apply').status,1);
+  assert.equal(fs.readFileSync(rules,'utf8'),current+'Eigener Zusatz');
+});

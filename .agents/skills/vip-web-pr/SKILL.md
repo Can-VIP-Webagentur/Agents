@@ -1,6 +1,6 @@
 ---
 name: vip-web-pr
-description: "Führe einen freigegebenen Webauftrag vom lokalen Git-Stand bis zum prüfbaren Pull Request ohne Live-Schaltung."
+description: "Für beauftragte Änderungen an Websites wie „bau die Startseite um“, „fix das Menü“ oder „setz das so um“ Git bis zum sicheren Pull Request begleiten. Bei reiner Beratung oder Prüfung nicht anwenden."
 ---
 
 # Webauftrag

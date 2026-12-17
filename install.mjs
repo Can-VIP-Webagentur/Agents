@@ -63,7 +63,7 @@ for (const [file,body] of plan) {
   }
   next[file]=digest(body);
   if(prior===next[file]) continue;
-  if(exists && (!old[file] || prior!==old[file] || ['AGENTS.md','CLAUDE.md'].includes(file))){
+  if(exists && (!old[file] || prior!==old[file])){
     conflicts.push(file);
     continue;
   }

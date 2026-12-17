@@ -1,6 +1,6 @@
 ---
 name: vip-trends
-description: "Recherchiere aktuelle Kurzvideoformate für TikTok, Instagram Reels und Facebook mit datierten Originalbelegen und lokaler Kundenpassung."
+description: "Bei „was geht gerade?“, frischen Videoideen oder neuen Reels aktuelle Formate für TikTok, Instagram und Facebook mit datierten Originalbelegen recherchieren. Nicht für reine Ausarbeitung vorgegebener Ideen."
 ---
 
 # Ein Trend braucht überprüfbare Dynamik

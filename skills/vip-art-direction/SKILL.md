@@ -1,6 +1,6 @@
 ---
 name: vip-art-direction
-description: "Entwickle Bildsprache und Layout einer Kundenwebsite bei Neuentwurf, Redesign oder generisch wirkenden KI-Entwürfen."
+description: "Bei neuen Websites, Redesign und Wünschen wie „mach das hochwertiger“, „sieht nach KI aus“ oder „weniger Baukasten“ eigenständige Bildsprache, Typografie und Layout entwickeln."
 ---
 
 # Vom Kundenbeleg zum Entwurf

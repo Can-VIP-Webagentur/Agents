@@ -1,6 +1,6 @@
 ---
 name: vip-web-review
-description: "Prüfe eine umgesetzte Website unabhängig im Browser auf Gestaltung, mobile Bedienung, Barrierefreiheit und lokale Auffindbarkeit."
+description: "Bei „schau mal drüber“, „prüf das mobil“, „passt die Seite so?“ im Webkontext und nach UI-Änderungen die Website auf Wirkung, Bedienung und Fehler prüfen."
 ---
 
 # Sichtprüfung und Funktionsnachweis

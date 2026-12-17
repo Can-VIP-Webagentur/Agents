@@ -1,6 +1,6 @@
 ---
 name: vip-drehplan
-description: "Übersetze geprüfte Kurzvideoideen in Redaktionsplan, Drehbuch, Shotlist und gebündelte Drehtage für Social-Media-Kunden."
+description: "Bei „wir drehen morgen“, „mach sechs Reels“, Contentplan, Drehbuch oder Shotlist aus Konzepten konkrete Einstellungen und Drehreihenfolge ableiten. Fehlende Ideen zuvor über vip-trends recherchieren."
 ---
 
 # Drehvorbereitung
