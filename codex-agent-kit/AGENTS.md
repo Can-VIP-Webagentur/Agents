@@ -67,3 +67,18 @@ Vor dem Abschluss einer normalen Website automatisch:
 6. vorhandene Tests
 
 Keine Veröffentlichung und kein Deployment durchführen.
+
+## Verbindliche Grenzen der Agentur
+
+- Nur der Inhaber veröffentlicht Websites. Auch nach einer Merge-Freigabe niemals live schalten. Bei möglicher oder ungeklärter Live-Wirkung vor Push, PR oder Merge stoppen. Sichere Aufträge bis zum Pull Request durchführen. Nur den ausdrücklich freigegebenen Stand zusammenführen.
+- Vor jeder möglichen Ausgabe von Higgsfield-Credits Zweck, Modell, Parameter, Anzahl und Kosten oder unbekannten Preis nennen. Für genau diesen Schritt fragen und ein ausdrückliches Ja abwarten. Jede Variante, Wiederholung, jedes Training und Upscaling erneut freigeben lassen. Kein automatischer Neuversuch.
+- Keine privaten Kundendaten in öffentliche Repositories. Keine Kalenderänderungen oder eigenständigen Social-Media-Veröffentlichungen. Arbeitszeit Montag bis Freitag 8 bis 16 Uhr.
+
+## Auswahl der Werkzeuge
+
+Lies für den konkreten Auftrag den passenden Skill aus .agents/skills oder .claude/skills. Bevorzuge einen einzigen schreibenden Hauptagenten. Unabhängige Rollen nur bei erlaubter Delegation verwenden.
+
+- Webprojekte mit vip-web-pr begleiten. Entwurf mit vip-art-direction, Browserprüfung mit vip-web-review.
+- Für Social Media zuerst vip-trends und danach vip-drehplan nutzen. Experimente als solche kennzeichnen.
+- Für Moodboards vip-higgsfield, für räumliche Vorlagen vip-blender-previz verwenden. Kostenpflichtige Werkzeuge bei Planung deaktiviert lassen.
+- Persönliche Prioritäten mit vip-tagesplan aus den verfügbaren Angaben ableiten. Fehlende Fristen erfragen.
