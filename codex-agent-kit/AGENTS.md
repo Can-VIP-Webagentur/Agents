@@ -31,9 +31,6 @@
 - Animationen müssen performant und touch-tauglich sein.
 - `prefers-reduced-motion` berücksichtigen.
 - In React Animationen korrekt aufräumen, zum Beispiel mit `gsap.context()`.
-- Sobald eine Aufgabe Animationen, Motion, Scroll-Effekte, Parallax,
-  Transitions oder Page Transitions enthält, automatisch `ui_gsap` verwenden.
-- Der Lead-Agent darf Animationscode nicht mit einer anderen Library umsetzen.
 
 ## Lokales SEO
 
@@ -52,51 +49,11 @@
 - Prüfe Indexierbarkeit, mobile Darstellung und Ladezeit.
 - Wenn lokales SEO nicht sinnvoll ist, begründe dies im Abschlussbericht.
 
-## Automatisches Routing
+## Social Media
 
-- Der Benutzer muss keinen Agenten ausdrücklich nennen.
-- Entscheide anhand des Auftrags automatisch, welcher Agent zuständig ist.
-- Frage nicht nach, welcher Agent verwendet werden soll.
-
-### Animation
-
-Wenn Animationen benötigt oder erwähnt werden:
-
-1. `ui_gsap` einsetzen.
-2. GSAP lokal einbinden.
-3. Animationscode zentral organisieren.
-4. Das Ergebnis anschließend in die Website integrieren.
-5. Lokal im Browser prüfen.
-
-### Prüfung
-
-Wenn der Benutzer „prüfe“, „überprüfe“, „auditieren“ oder „review“ sagt:
-
-- Bei einer normalen Website automatisch `local_seo` und `reviewer` verwenden.
-- Bei einer Landingpage automatisch `reviewer` verwenden.
-- Lokales SEO bei Landingpages nur bei ausdrücklicher Anweisung prüfen.
-- Beide Prüfungen zuerst read-only durchführen.
-- Ergebnisse nach Priorität zusammenfassen.
-
-### Social Media
-
-Wenn der Auftrag Social-Media-Content, Redaktionsplanung, Captions,
-Hooks oder Visual-Briefings betrifft:
-
-- automatisch `social_content` verwenden.
 - Nur in `content/` und `public/social/` arbeiten.
 - Keinen Anwendungscode verändern.
 - Nichts veröffentlichen.
-
-## Agents
-
-- `lead` koordiniert Planung, Umsetzung und Integration.
-- `ui_gsap` bearbeitet Animationen und Motion.
-- `local_seo` prüft lokales SEO read-only.
-- `reviewer` prüft Code, UI, Accessibility und Qualität read-only.
-- `social_content` erstellt Social-Media-Material.
-- Schreibende Agents dürfen nicht gleichzeitig dieselben Dateien bearbeiten.
-- Read-only-Prüfungen dürfen parallel laufen.
 
 ## Abschluss
 

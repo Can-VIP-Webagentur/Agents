@@ -1,6 +1,6 @@
 # Codex Agent Kit
 
-Dieses Paket bringt Projektregeln, Agentenrollen und Skills für die Webentwicklung mit. Eine Übersicht in einfacher Sprache findest du in der [README im Hauptordner](../README.md).
+Dieses Paket enthält Projektregeln und einen lokalen GSAP-Import.
 
 ## Installation
 
@@ -16,18 +16,15 @@ Dieses Paket bringt Projektregeln, Agentenrollen und Skills für die Webentwickl
 5. Prüfe die Einrichtung mit:
 
    ```text
-   Prüfe die aktiven Projektanweisungen und nenne die erkannten Agentenrollen.
+   Prüfe die aktiven Projektanweisungen.
    Nimm keine Änderungen vor.
    ```
 
 ## Enthalten
 
-- `AGENTS.md` – dauerhafte Projektregeln und automatisches Routing
-- `.agents/skills/` – 14 Skills für Agentenkoordination, Webentwicklung, GSAP, Three.js und Landingpages
+- `AGENTS.md` – dauerhafte Projektregeln
 - `src/animations/gsap.ts` – zentraler lokaler GSAP-Import
-- `THIRD_PARTY_LICENSES/` – Lizenztexte für mitgelieferte GSAP- und Three.js-Skills
-
-Die Rollen `lead`, `ui_gsap`, `local_seo`, `reviewer` und `social_content` sind in `AGENTS.md` beschrieben. Separate Agent-Dateien sind in diesem Paket derzeit nicht enthalten.
+- `THIRD_PARTY_LICENSES/` – Lizenztexte zu früher mitgelieferten GSAP- und Three.js-Skills
 
 ## Feste Regeln
 
