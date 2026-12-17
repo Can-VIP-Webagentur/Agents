@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<title>Prüfung der Layoutwerte</title>
+<h1>Inhaltskanten, Spalten und Schrift</h1>
+<pre id="report">Textgröße | Breite | Rand | Titel | Text | Test
+</pre>
+<script type="module">
+const report = document.querySelector('#report');
+for (const scale of [1, 2]) {
+  for (const width of [320, 390, 768, 1024, 1440, 1920]) {
+    const frame = document.createElement('iframe');
+    frame.width = width;
+    frame.height = 950;
+    frame.style.border = '0';
+    const ready = new Promise(resolve => frame.onload = resolve);
+    frame.srcdoc = `<!doctype html><html lang="de" style="font-size:${scale*100}%">
+      <link rel="stylesheet" href="../skills/vip-design-system/assets/foundation.css">
+      <body class="site-flow">
+      <header class="site-container">Studio</header>
+      <main class="site-container site-stack">
+        <h1 class="site-title">Ausstellungsarchitektur für morgen</h1>
+        <p class="site-prose">Das ist eine kurze Textzeile.</p>
+        <div class="site-grid"><div></div></div>
+      </main>
+      <footer class="site-container">Kontakt</footer>`;
+    document.body.append(frame);
+    await ready;
+    const doc = frame.contentDocument;
+    const style = selector => frame.contentWindow.getComputedStyle(doc.querySelector(selector));
+    const w = doc.documentElement.clientWidth;
+    const gutter = Math.min(80*scale, Math.max(Math.min(20*scale,width*.0625),width*.05));
+    const edge = Math.max(gutter,(w-1280*scale)/2);
+    const aligned = [...doc.querySelectorAll('.site-container')].every(el => {
+      const box = el.getBoundingClientRect();
+      return Math.abs(box.left-edge)<1 && Math.abs(box.right-w+edge)<1;
+    });
+    const grid = style('.site-grid').gridTemplateColumns.split(' ').length;
+    const ok = aligned && doc.documentElement.scrollWidth<=w &&
+      grid===(width>=1024?12:width>=768?8:4) && parseFloat(style('p').fontSize)>=16*scale;
+    report.textContent += [scale*100,width,style('header').marginLeft,style('h1').fontSize,
+      style('p').fontSize,ok?'OK':'FEHLER'].join(' | ')+'\n';
+    frame.remove();
+  }
+}
+</script>
+</html>

@@ -5,6 +5,8 @@ description: "Bei „schau mal drüber“, „prüf das mobil“, „passt die S
 
 # Sichtprüfung und Funktionsnachweis
 
+Vergleiche die gemessenen Kanten und Typografierollen mit dem zentralen System aus vip-design-system. Bei einer Designkritik die passenden Abschnitte der [Impeccable-Rubrik](references/critique-rubric.md) zur kognitiven Belastung, Hierarchie und Bedienung nutzen. Die Rubrik ist ein eigenständiger Auszug. Ihre Schweregrade auf die Befundliste abbilden. Keine zusätzliche Engine starten.
+
 Arbeite lesend. Prüfe die lokal laufende Seite mit freigegebenen Browserwerkzeugen. Bei fehlendem Browser nur Codebefunde berichten. Keine echten Anfragen, Bestellungen, Tracking- oder Live-Tests auslösen.
 
 - Vergleiche bei 390, 768 und 1440 Pixeln den Einstieg und eine vollständige Seite. Folge jeweils einer echten Besucheraufgabe vom Einstieg bis kurz vor dem Versand. Prüfe Menü, Zurück, Fokus, Escape, leere und fehlerhafte Felder. Bei 320 Pixeln und 200 Prozent Zoom zusätzlich Überlauf, beschnittene Wörter und überlagerte Buttons suchen.

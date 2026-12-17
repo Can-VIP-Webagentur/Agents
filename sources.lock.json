@@ -1,0 +1,290 @@
+{
+  "gsap": {
+    "source": "https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760",
+    "license": "MIT",
+    "files": {
+      "skills/gsap-core/SKILL.md": {
+        "source": "skills/gsap-core/SKILL.md",
+        "sha256": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3"
+      },
+      "skills/gsap-core/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-frameworks/SKILL.md": {
+        "source": "skills/gsap-frameworks/SKILL.md",
+        "sha256": "842d9d3659ec3ddc8abbdc524708f8facf81f468ac25d0577f48c759c4fa31e6"
+      },
+      "skills/gsap-frameworks/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-performance/SKILL.md": {
+        "source": "skills/gsap-performance/SKILL.md",
+        "sha256": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e"
+      },
+      "skills/gsap-performance/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-plugins/SKILL.md": {
+        "source": "skills/gsap-plugins/SKILL.md",
+        "sha256": "5838b856c74c07fbc9fa99b6dfd1eee34ea554c3e530c30e0d58014b707d70a4"
+      },
+      "skills/gsap-plugins/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-react/SKILL.md": {
+        "source": "skills/gsap-react/SKILL.md",
+        "sha256": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74"
+      },
+      "skills/gsap-react/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-scrolltrigger/SKILL.md": {
+        "source": "skills/gsap-scrolltrigger/SKILL.md",
+        "sha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4"
+      },
+      "skills/gsap-scrolltrigger/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-timeline/SKILL.md": {
+        "source": "skills/gsap-timeline/SKILL.md",
+        "sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02"
+      },
+      "skills/gsap-timeline/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      },
+      "skills/gsap-utils/SKILL.md": {
+        "source": "skills/gsap-utils/SKILL.md",
+        "sha256": "1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba"
+      },
+      "skills/gsap-utils/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "51b04b06556662dd817e8f4aa6d06bc7139dc73739e1319a7233cfde3e147b90"
+      }
+    }
+  },
+  "three": {
+    "source": "https://github.com/cesartevisual/threejs-skills/tree/b7d31cb4a05806ace4143fb33f840e51fc871827",
+    "license": "MIT",
+    "files": {
+      "skills/threejs-accessibility/SKILL.md": {
+        "source": "skills/threejs-accessibility/SKILL.md",
+        "sha256": "d4b7a54768b58ce7ec38ce17547a9be4bcbd84bb19f0ab740c55dd967449c5a3"
+      },
+      "skills/threejs-accessibility/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-animation/SKILL.md": {
+        "source": "skills/threejs-animation/SKILL.md",
+        "sha256": "8a9a015d03107c69fc141dcd761f5af282c5c210ac019e7c625bc8f01330e06a"
+      },
+      "skills/threejs-animation/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-assets/SKILL.md": {
+        "source": "skills/threejs-assets/SKILL.md",
+        "sha256": "b6dc83a30148bb071119a9329235a1329b6af4a2d8671b0aea33e0dc9a14f4b9"
+      },
+      "skills/threejs-assets/references/pipeline.md": {
+        "source": "skills/threejs-assets/references/pipeline.md",
+        "sha256": "c9c31b899e7774f4fafd73d7e0e4a928a7540ccb482b43990e723acb2f94e97d"
+      },
+      "skills/threejs-assets/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-debugging/SKILL.md": {
+        "source": "skills/threejs-debugging/SKILL.md",
+        "sha256": "3322f5b3a35e49683c3017a6f16695bac7b5f122c864ba9df8ce406306674a1a"
+      },
+      "skills/threejs-debugging/references/diagnostics.md": {
+        "source": "skills/threejs-debugging/references/diagnostics.md",
+        "sha256": "12c3219e8115095ef0e407d41c0a96b667742bae9e486d032aa26f54594b02e8"
+      },
+      "skills/threejs-debugging/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-geometry/SKILL.md": {
+        "source": "skills/threejs-geometry/SKILL.md",
+        "sha256": "f1e5d7c55546ec0e6c4d9d35c3021c945845a050d69a2141a9c268fcdb5e8546"
+      },
+      "skills/threejs-geometry/references/forma.md": {
+        "source": "skills/threejs-geometry/references/forma.md",
+        "sha256": "f7ea76b3bec5511c1e152da23252079bc25b8d2ecd36134259af783e29dba809"
+      },
+      "skills/threejs-geometry/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-html/SKILL.md": {
+        "source": "skills/threejs-html/SKILL.md",
+        "sha256": "6cf97e03ab85d945334e216860c5274f567fef237b8e1f43b5122388b1715d70"
+      },
+      "skills/threejs-html/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-interaction/SKILL.md": {
+        "source": "skills/threejs-interaction/SKILL.md",
+        "sha256": "9147ab0433fa21f0e7d686264030a9b3b597143edb9147c23ef72ad5e0b002e6"
+      },
+      "skills/threejs-interaction/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-lighting/SKILL.md": {
+        "source": "skills/threejs-lighting/SKILL.md",
+        "sha256": "2b67f9d48fb7d5cc26529c81e51de6e3ca07d12444084494f2dabb69746d5313"
+      },
+      "skills/threejs-lighting/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-materials/SKILL.md": {
+        "source": "skills/threejs-materials/SKILL.md",
+        "sha256": "d55204243554b5083b690d75ec48389f93083e2ea41660161a70a06a7b9845a1"
+      },
+      "skills/threejs-materials/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-particles/SKILL.md": {
+        "source": "skills/threejs-particles/SKILL.md",
+        "sha256": "efa33347fa342d64959091226daa429774b53d221143b73cde9cd62902a2e67c"
+      },
+      "skills/threejs-particles/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-performance/SKILL.md": {
+        "source": "skills/threejs-performance/SKILL.md",
+        "sha256": "6ee976d376026c8f4fb59012efbd0456598d4e0953faa7b7040a5192dad5584b"
+      },
+      "skills/threejs-performance/references/profile.md": {
+        "source": "skills/threejs-performance/references/profile.md",
+        "sha256": "54d156b023648a800b127f83027fd8a81df9dc04ed302d0f339374417f9bcf59"
+      },
+      "skills/threejs-performance/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-postprocessing/SKILL.md": {
+        "source": "skills/threejs-postprocessing/SKILL.md",
+        "sha256": "e62a2fa802975a473fe1f5cdce8ad9af202651a0b0600e252eff6bf762080d6f"
+      },
+      "skills/threejs-postprocessing/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-product-viewer/SKILL.md": {
+        "source": "skills/threejs-product-viewer/SKILL.md",
+        "sha256": "6def23c9957c2b5df2f92902ce054af4ec5afac97c3ef8cd5654f4b67ea6c8ae"
+      },
+      "skills/threejs-product-viewer/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-r3f/SKILL.md": {
+        "source": "skills/threejs-r3f/SKILL.md",
+        "sha256": "c6482b5e81da2da6840414a522242eda21841163bc0acf954737e5a0d4931914"
+      },
+      "skills/threejs-r3f/references/renderers.md": {
+        "source": "skills/threejs-r3f/references/renderers.md",
+        "sha256": "54697bbb342ec4d48edb646d455f75712c7fc4f561c08be5f48107d83a436406"
+      },
+      "skills/threejs-r3f/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-scene/SKILL.md": {
+        "source": "skills/threejs-scene/SKILL.md",
+        "sha256": "cc4da74b2876cfe41f81d073b0dffe0680c887786e1e85563d3e2f84e336b9b2"
+      },
+      "skills/threejs-scene/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-shaders/SKILL.md": {
+        "source": "skills/threejs-shaders/SKILL.md",
+        "sha256": "d05e61ba741368f7204bbd9ae1a02b65f1682057010f5bac2cfbd4fe21389ae0"
+      },
+      "skills/threejs-shaders/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-testing/SKILL.md": {
+        "source": "skills/threejs-testing/SKILL.md",
+        "sha256": "cf79cab0f131478327a4498ed2ef5ef3e7487fc624693e0f7f6115b5166aadd8"
+      },
+      "skills/threejs-testing/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-web/SKILL.md": {
+        "source": "skills/threejs-web/SKILL.md",
+        "sha256": "e74d5c44db9a3435dc41af7145e525c8caeeef5038b3d2a29a9232a5343e118b"
+      },
+      "skills/threejs-web/references/routing.md": {
+        "source": "skills/threejs-web/references/routing.md",
+        "sha256": "160bc6be43bdc1554b19eedfbd56610210b24ba70ef531743c4b81baa7297dfc"
+      },
+      "skills/threejs-web/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      },
+      "skills/threejs-webgpu/SKILL.md": {
+        "source": "skills/threejs-webgpu/SKILL.md",
+        "sha256": "cc074129d97bb7db88ccdf75094f5c1c7655960b90a163c1cc7037e928e40f3b"
+      },
+      "skills/threejs-webgpu/references/migration.md": {
+        "source": "skills/threejs-webgpu/references/migration.md",
+        "sha256": "9c6c4836a29df6c6c9a67b688e01a684fedbf98219b57f84978b8cb50686ce06"
+      },
+      "skills/threejs-webgpu/LICENSE.txt": {
+        "source": "LICENSE",
+        "sha256": "01ec0c5bcde294bfe55837fe35d4a0369f9ed2427c0560b0c9f92763eecd8eb3"
+      }
+    }
+  },
+  "anthropic": {
+    "source": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "license": "Apache-2.0",
+    "files": {
+      "skills/frontend-design/SKILL.md": {
+        "source": "skills/frontend-design/SKILL.md",
+        "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3"
+      },
+      "skills/frontend-design/LICENSE.txt": {
+        "source": "skills/frontend-design/LICENSE.txt",
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+      }
+    }
+  },
+  "design": {
+    "source": "https://github.com/pbakaus/impeccable/tree/476a2f7f355f3787f9239d553344305d546c070d",
+    "license": "Apache-2.0",
+    "files": {
+      "skills/vip-web-review/references/critique-rubric.md": {
+        "source": ".agents/skills/impeccable/reference/critique-rubric.md",
+        "sha256": "ba070404e3f61c62b40c25a5d096b803825408de12a0fbb559b1587c89692866"
+      },
+      "skills/vip-web-review/references/LICENSE": {
+        "source": "LICENSE",
+        "sha256": "02bb8c3b4e70190e3986c0404ad2fd8d639b4f534252d82379cc1b502b6d1812"
+      },
+      "skills/vip-web-review/references/NOTICE.md": {
+        "source": "NOTICE.md",
+        "sha256": "8c71f64b2cfcfedcb927ae7e3ef2220279f5c516611d3f5487b291add8cc1308"
+      }
+    }
+  }
+}

@@ -16,13 +16,36 @@ if (!fs.statSync(target).isDirectory() || target===path.parse(target).root || ta
 const read = file=>fs.readFileSync(path.join(root,file),'utf8');
 const digest = data=>createHash('sha256').update(data).digest('hex');
 const plan = new Map();
-for (const name of fs.readdirSync(path.join(root,'skills')).sort()) {
-  if (!/^vip-[a-z-]+$/.test(name)) continue;
-  const file = name+'/SKILL.md';
-  const src = read('skills/'+file);
-  if (!src.startsWith('---\nname: '+name+'\ndescription: ')) throw Error(file);
-  for(const base of ['.agents/skills/','.claude/skills/']) plan.set(base+file,src);
+const sources = JSON.parse(read('sources.lock.json'));
+const locked = new Map(Object.values(sources).flatMap(entry=>Object.entries(entry.files)));
+const verified = new Set();
+function addSkillFiles(rel, external) {
+  for (const entry of fs.readdirSync(path.join(root,'skills',rel),{withFileTypes:true})) {
+    const file = rel+'/'+entry.name;
+    if (entry.isDirectory()) {
+      if (!['references','assets'].includes(entry.name)) throw Error('Unexpected directory: '+file);
+      addSkillFiles(file, external);
+      continue;
+    }
+    if (!entry.isFile() || (file !== 'vip-design-system/assets/foundation.css' && !/^(?:SKILL[.]md|LICENSE(?:[.]txt)?|[a-zA-Z0-9_-]+[.]md)$/.test(entry.name)))
+      throw Error('Unexpected file: '+file);
+    const key='skills/'+file;
+    const src=read(key);
+    const lock=locked.get(key);
+    if (lock) {
+      if (digest(src)!==lock.sha256) throw Error('Ungeprüfte Änderung: '+file);
+      verified.add(key);
+    } else if(external) throw Error('Fehlende Quellenangabe: '+file);
+    for(const base of ['.agents/skills/','.claude/skills/']) plan.set(base+file,src);
+  }
 }
+for (const name of fs.readdirSync(path.join(root,'skills')).sort()) {
+  if (!/^[a-z][a-z0-9-]*$/.test(name) || !fs.lstatSync(path.join(root,'skills',name)).isDirectory()) throw Error(name);
+  addSkillFiles(name,!name.startsWith('vip-'));
+  const src=plan.get('.agents/skills/'+name+'/SKILL.md');
+  if (!src?.startsWith('---\nname: '+name+'\ndescription: ')) throw Error(name);
+}
+for (const key of locked.keys()) if (!verified.has(key)) throw Error('Fehlende Datei: '+key);
 const roles=JSON.parse(read('roles.json'));
 for (const [name,[skill,description,instructions]] of Object.entries(roles)) {
   const skillFile='skills/'+skill+'/SKILL.md';
