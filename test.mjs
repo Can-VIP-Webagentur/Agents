@@ -23,7 +23,11 @@ test('Vorschau, Installation, Plattformgleichheit und Wiederholung',t=>{
   const file=rel=>fs.readFileSync(path.join(project,rel),'utf8');
   assert.equal(file('CLAUDE.md'),'@AGENTS.md\n');
   const index=JSON.parse(file('.vip-kit.json'));
-  assert.equal(Object.keys(index).length,30);
+  assert.equal(Object.keys(index).length,170);
+  assert.equal(fs.readdirSync(path.join(project,'.agents/skills')).length,40);
+  for(const key of Object.keys(index).filter(k=>k.startsWith('.agents/skills/'))){
+    assert.equal(file(key),file(key.replace('.agents/','.claude/')));
+  }
   for(const name of fs.readdirSync(path.join(project,'.agents/skills'))){
     assert.equal(file('.agents/skills/'+name+'/SKILL.md'),file('.claude/skills/'+name+'/SKILL.md'));
   }
@@ -62,7 +66,7 @@ test('Unveränderte Kit-Regeln aktualisieren, lokale Änderungen schützen',asyn
   fs.writeFileSync(index,JSON.stringify(state));
   assert.equal(run('--apply').status,0);
   assert.equal(fs.readFileSync(rules,'utf8'),current);
-  for(const [,name] of current.matchAll(/\b(vip-[a-z-]+)\b/g)){
+  for(const [,name] of current.matchAll(/\b((?:vip|threejs|gsap)-[a-z0-9-]+|frontend-design)\b/g)){
     for(const [skills,agents,ext] of [['.agents','.codex','toml'],['.claude','.claude','md']]){
       assert.ok(fs.existsSync(path.join(project,skills,'skills',name,'SKILL.md'))||
         fs.existsSync(path.join(project,agents,'agents',name+'.'+ext)),name);

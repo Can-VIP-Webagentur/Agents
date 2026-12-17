@@ -5,6 +5,8 @@ description: "Für beauftragte Änderungen an Websites wie „bau die Startseite
 
 # Webauftrag
 
+Vor Layoutarbeit vip-design-system laden. Bei Bewegungs- und 3D-Aufträgen die Zuordnung in AGENTS.md beachten. 3D mit threejs-testing und threejs-accessibility prüfen. Der Build allein belegt keine funktionierende Animation.
+
 - Prüfe git status, aktuellen Branch, Remote, Hauptbranch und Projektanweisungen. Ordne die Domain dem richtigen Repository zu. Prüfe Workflows, Hosting-Integrationen und produktive Branches. Bei unklarer Veröffentlichungswirkung lokal weiterarbeiten und vor dem betroffenen Netzwerkschritt stoppen.
 - Nutze für jeden Auftrag einen eigenen Branch. Bei paralleler Arbeit getrennte Worktrees, Testdaten und Ports nutzen. Unbekannte Änderungen nie zurücksetzen, aufnehmen oder überschreiben. Ein schreibender Bearbeiter pro Arbeitsverzeichnis.
 - Lies Lockfile und Projektskripte. Bei Designaufträgen vip-art-direction heranziehen. Führe relevante Tests, Lint, Build und bei Oberflächen vip-web-review aus. Fehlende Prüfungen begründen. Belege ohne personenbezogene Daten sichern.

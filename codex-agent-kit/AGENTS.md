@@ -21,11 +21,34 @@
 - Accessibility, SEO und Ladezeit berücksichtigen.
 - Vor Abschluss die Website lokal im Browser prüfen.
 
+## Verbindliches Webdesign-System
+
+Bei neuen Websites, Redesigns und Layoutänderungen automatisch vip-design-system lesen. Bei gestalterischer Freiheit frontend-design mit vip-art-direction verbinden. Bestehende Markenregeln, echte Inhalte und die Aufgabe haben Vorrang. Pro Website vor dem ersten Seitenbau gemeinsame :root-Variablen oder das vorhandene Theme für Seitenränder, maximale Breite, Spalten, Abstände und Schriftrollen festlegen. Diese Rollen für Header, Seiten, Unterseiten, Komponenten und Footer wiederverwenden. Keine zufälligen Einzelwerte. Die Vorlage nur an neue Projekte angepasst einbinden. Bei bestehenden Websites die vorhandene Quelle erweitern. An Inhaltskanten, Schriftstufen, Textvergrößerung und Umbrüchen messen. Bei Designkritik vip-web-review samt passender Impeccable-Rubrik heranziehen.
+
+## Automatische Auswahl für Motion und 3D im Web
+
+Diese Zuordnung ergänzt den Webauftrag. Lies nur die zum gewünschten Effekt passenden SKILL.md aus dem jeweiligen Skill-Ordner. Bei Webseiten mit Kamera, Szene, Scrollen und Produkten den Webkontext beibehalten. Keine Film- oder Social-Media-Workflows auslösen, außer ein gesonderter Videoauftrag liegt vor. Bei statischen Layouts keine Animation oder 3D-Bibliothek erzwingen.
+
+| Gewünschtes Ergebnis | Automatisch hinzunehmen |
+| --- | --- |
+| Animation, Einstieg oder Hover | gsap-core, bei einer Abfolge gsap-timeline |
+| Beim Scrollen festhalten, Parallax, horizontale Abschnitte oder Scrubbing | gsap-scrolltrigger mit gsap-core, bei mehreren Schritten gsap-timeline |
+| Buchstaben, SVG, Morph, Bewegungspfad oder Layoutwechsel | gsap-plugins, bei Mapping und Interpolation gsap-utils |
+| GSAP in React bzw. anderen Frameworks | gsap-react bzw. gsap-frameworks, bei Ruckeln gsap-performance |
+| Interaktive 3D-Website | threejs-web und threejs-scene. Bei Modellen threejs-assets, bei eigenen Formen threejs-geometry. |
+| Produkt manuell drehen, auswählen oder konfigurieren | threejs-product-viewer und threejs-interaction. Bei Material und Licht threejs-materials und threejs-lighting. |
+| Scrollen steuert Kamera, 3D-Produkt oder Shader | vip-scroll-story mit gsap-scrolltrigger, gsap-timeline und bei Three.js threejs-animation. Bei reiner Scrollsteuerung keine zusätzlichen Drag- oder Orbit-Controls. |
+| Canvas mit HTML oder React Three Fiber | threejs-html bzw. threejs-r3f |
+| GLSL, Verzerrung, Flüssigkeit oder WebGL | vip-webgl. Für Three.js mit WebGLRenderer threejs-shaders, für WebGPU und TSL threejs-webgpu. |
+| Partikel, Bloom oder Passes | threejs-particles bzw. threejs-postprocessing |
+| 3D-Fehler, schwarzer Canvas, Speicher oder Bildrate | threejs-debugging bzw. threejs-performance |
+| Abschluss von 3D-Änderungen | threejs-accessibility und threejs-testing zusätzlich zum Webreview |
+
 ## Animationen
 
-- Jede Animation wird mit lokal eingebundenem GSAP umgesetzt.
+- Zeitachsen und DOM-Animationen lokal mit GSAP umsetzen. 3D-Renderer behalten ihre eigene Rendersteuerung. Keine zweite Render-Schleife für GSAP erzeugen.
 - Kein GSAP über CDN.
-- Keine Framer-Motion-, Anime.js- oder ähnlichen Libraries verwenden.
+- Keine konkurrierenden Tween-Bibliotheken installieren. Three.js und WebGL sind für räumliche Inhalte und Shader vorgesehen.
 - Für Scroll-Animationen GSAP mit ScrollTrigger verwenden.
 - Animationscode unter `src/animations/` organisieren.
 - Animationen müssen performant und touch-tauglich sein.

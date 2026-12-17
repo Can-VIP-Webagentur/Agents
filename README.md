@@ -1,6 +1,6 @@
 # VIP Agentur-Kit
 
-Neun deutschsprachige Skills und fünf spezialisierte Rollen für Codex und Claude Code. Der Hauptagent setzt Änderungen um. Die übrigen Rollen geben Empfehlungen oder prüfen das Ergebnis.
+40 Skills für Agenturaufträge und fünf spezialisierte Rollen für Codex und Claude Code. Der Hauptagent setzt Änderungen um. Die übrigen Rollen geben Empfehlungen oder prüfen das Ergebnis.
 
 ## Schnellstart
 
@@ -16,7 +16,32 @@ Der Zielordner muss existieren. Ohne --apply zeigt der Befehl eine Vorschau. Die
 
 Bei abweichenden vorhandenen Regeln stoppt der Standardlauf vor dem Schreiben. Mit --keep-rules bleiben vorhandene AGENTS.md und CLAUDE.md erhalten. Dann die [Projektregeln](codex-agent-kit/AGENTS.md) selbst abgleichen und in CLAUDE.md den Import @AGENTS.md berücksichtigen. Keine widersprüchlichen Freigaberegeln aktiv lassen.
 
-## Welcher Skill hilft wann?
+## Webdesign ohne Befehle
+
+Der Auftrag bestimmt die Auswahl. Alle 40 Skills stehen in Codex und Claude Code projektlokal bereit. Das Kit installiert keine JavaScript-Bibliotheken in Kundenprojekten. Der Assistent prüft zuerst den bestehenden Stack und übernimmt nur die nötigen Module.
+
+| Beispiel | Automatische Auswahl |
+| --- | --- |
+| „Die Seitenränder und die Schrift variieren überall.“ | [Designsystem](skills/vip-design-system/SKILL.md) mit gemeinsamen CSS-Werten und Abgleich mehrerer Seiten |
+| „Entwirf eine individuelle Portfolioseite.“ | [Frontend Design](skills/frontend-design/SKILL.md), Art Direction und Designsystem |
+| „Die Überschrift soll sich beim Scrollen aufbauen.“ | [GSAP](skills/gsap-core/SKILL.md), [ScrollTrigger](skills/gsap-scrolltrigger/SKILL.md), ggf. Plugins und Timeline |
+| „Beim Scrollen soll die Kamera um das Produkt fahren.“ | [Scrollszene](skills/vip-scroll-story/SKILL.md), [Three.js](skills/threejs-web/SKILL.md) und ScrollTrigger |
+| „Lass das Bild unter dem Mauszeiger wie Wasser reagieren.“ | [WebGL](skills/vip-webgl/SKILL.md) und bei passendem Renderer [GLSL](skills/threejs-shaders/SKILL.md) |
+
+### Gemeinsame Gestaltung pro Projekt
+
+Die [CSS-Vorlage](skills/vip-design-system/assets/foundation.css) definiert anpassbare Startwerte für neue Projekte. Das jeweilige Projekt bestimmt seine eigenen Werte. Ein vorhandenes Theme bleibt maßgeblich. Den Hintergrund über die gesamte Breite legen und den Inhalt in .site-container setzen. Mehrere Abschnitte über .site-flow gruppieren, Überschrift und Text in .site-stack. Mit [tests/layout.html](tests/layout.html) im Browser die Vorlage bei sechs Breiten und zwei Schriftgrößen prüfen.
+
+### Auswahl und Herkunft
+
+- **GreenSock** liefert acht offizielle GSAP-Skills einschließlich Frameworks, React, ScrollTrigger, Timeline und Performance.
+- **Three.js Skills** von cesartevisual liefert 19 spezialisierte Web-Module einschließlich Kamera, Materialien, Produktviewer, R3F, Shader und Tests. Bei fehlenden optionalen Modulen die Dokumentation der installierten Version heranziehen.
+- **Anthropic** liefert frontend-design für visuelle Richtung und Typografie. **Impeccable** ergänzt den bestehenden Review mit der isolierten Bewertungsrubrik. Die Impeccable-Engine und Taste Skill sind nicht installiert. Damit erfordert das Kit keine zusätzlichen Entwurfsskripte oder externen Bildabrufe.
+- **12 eigene Skills** verbinden diese Komponenten mit den übrigen Agenturabläufen. Jeder Auftrag lädt nur relevante Anweisungen. Die Auswahl ist modellgestützt.
+
+[sources.lock.json](sources.lock.json) enthält für jede externe Datei Quelle, Commit, Lizenz und SHA-256. Der Installer prüft die gekennzeichneten Dateien vor jedem Schreibvorgang. Originale, Lizenzen und Referenzen werden gemeinsam kopiert. Beim Aktualisieren neue Versionen vor Übernahme prüfen.
+
+## Weitere Agenturaufgaben
 
 | Auftrag | Skill | Prüfbares Ergebnis |
 | --- | --- | --- |
@@ -50,7 +75,3 @@ Die Regeln steuern das Verhalten der Assistenten. Sie sind keine technische Sper
 ## Pflege
 
 Quellen sind skills/, roles.json und codex-agent-kit/AGENTS.md. Änderungen mit node install.mjs . --apply im Kit spiegeln. Unveränderte, vom Installer verwaltete Regeln werden bei Updates mit aktualisiert. Eigene Fassungen bleiben geschützt. Anschließend node --test test.mjs ausführen. Lokal geänderte Kopien werden nicht automatisch ersetzt. Aus dem Katalog entfernte Dateien bleiben in Zielprojekten bis zur manuellen Prüfung bestehen.
-
-Für einen fairen Gestaltungsvergleich in getrennten Testprojekten dieselben Texte, Fotos, Breiten und Zeitbudgets verwenden. [Impeccable](https://github.com/pbakaus/impeccable), [Taste Skill](https://github.com/Leonxlnx/taste-skill) und [Anthropic Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) sind optionale Vergleichskandidaten. Sie sind nicht enthalten. Vor einer Übernahme Lizenz, Version, Skripte und externe Verbindungen prüfen.
-
-Die Installation enthält keine Kundenprofile, Drittanbieter-Skills, API-Schlüssel oder kostenpflichtigen Integrationen.
