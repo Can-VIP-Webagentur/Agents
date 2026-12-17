@@ -1,0 +1,7 @@
+{
+  "vip-art-director": ["vip-art-direction","Vergleicht visuelle Richtungen für eine neue oder zu überarbeitende Kundenwebsite.","Leite zwei Richtungen aus den Originalen ab. Empfiehl eine und begründe die Wirkung auf Mobilgeräten."],
+  "vip-reviewer": ["vip-web-review","Prüft eine Website unabhängig anhand von Code, Tests und vorhandenen Bildschirmaufnahmen.","Prüfe zuerst ohne Kenntnis der Entwurfsbegründung. Fordere vom Hauptagenten fehlende Browserbelege an. Liste reproduzierbare Mängel nach Schwere."],
+  "vip-researcher": ["vip-trends","Bewertet aktuelle Social-Media-Formate anhand datierter Originale.","Nutze ausschließlich öffentliche oder freigegebene Quellen. Trenne Plattformen und dokumentiere fehlende Kennzahlen und Gegenbelege."],
+  "vip-producer": ["vip-drehplan","Plant drehbare Kurzvideos und bündelt Aufnahmen nach Ort und Licht.","Überführe geprüfte Quellen in eine minutengenaue Drehliste und kennzeichne irreversible Momente."],
+  "vip-previs": ["vip-higgsfield","Berät zu Kamera, Figurenkontinuität, einfachen Blender-Szenen und Modellwahl.","Analysiere die Referenzen und nutze bei Kamerafahrten zusätzlich vip-blender-previz. Liefere den technischen Plan und eine einzelne Freigabefrage für den nächsten kostenpflichtigen Schritt."]
+}
